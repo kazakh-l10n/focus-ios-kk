@@ -7,7 +7,7 @@
     <body>
       <trans-unit id="Intents.Erase.Description" xml:space="preserve">
         <source>Erase browsing session</source>
-        <target>Шолу сессиясын өшіру</target>
+        <target>Шолу сеансын өшіру</target>
         <note/>
       </trans-unit>
       <trans-unit id="Intents.Erase.Title" xml:space="preserve">
@@ -24,27 +24,27 @@
     <body>
       <trans-unit id="NSCameraUsageDescription" xml:space="preserve">
         <source>This lets you take and upload photos.</source>
-        <target>Бұл арқылы фотоларды түсіріп, жүктеуге болады.</target>
+        <target>Бұл фотоларды түсіруге және жүктеп салуға мүмкіндік береді.</target>
         <note>Privacy - Camera Usage Description</note>
       </trans-unit>
       <trans-unit id="NSFaceIDUsageDescription" xml:space="preserve">
         <source>This lets you unlock the app.</source>
-        <target>Бұл көмегімен қолданбаны босата аласыз.</target>
+        <target>Бұл қолданбаның құлпын ашуға мүмкіндік береді.</target>
         <note>Privacy - Face ID Usage Description</note>
       </trans-unit>
       <trans-unit id="NSLocationWhenInUseUsageDescription" xml:space="preserve">
         <source>Websites you visit may request your location.</source>
-        <target>Сіз ашатын веб-сайттар сізден орналасуыңызды сұрауы мүмкін.</target>
+        <target>Сіз кірген веб-сайттар тұрған жеріңізді сұрауы мүмкін.</target>
         <note>Privacy - Location When In Use Usage Description</note>
       </trans-unit>
       <trans-unit id="NSMicrophoneUsageDescription" xml:space="preserve">
         <source>This lets you take and upload videos.</source>
-        <target>Бұл арқылы видеоларды түсіріп, жүктеуге болады.</target>
+        <target>Бұл видеоларды түсіруге және жүктеп салуға мүмкіндік береді.</target>
         <note>Privacy - Microphone Usage Description</note>
       </trans-unit>
       <trans-unit id="NSPhotoLibraryAddUsageDescription" xml:space="preserve">
         <source>This lets you save and upload photos.</source>
-        <target>Бұл арқылы фотоларды сақтап, жүктеуге болады.</target>
+        <target>Бұл фотоларды сақтауға және жүктеп салуға мүмкіндік береді.</target>
         <note>Privacy - Photo Library Additions Usage Description</note>
       </trans-unit>
       <trans-unit id="UIApplicationShortcutItemTitle.EraseAndOpen" xml:space="preserve">
@@ -61,12 +61,12 @@
     <body>
       <trans-unit id="Intro.Slides.History.Description" xml:space="preserve">
         <source>Clear your entire browsing session history, passwords, cookies anytime with a single tap.</source>
-        <target>Шолулар тарихын, парольдерді және cookies файлдарын кез келген уақытта бір шертумен өшіріңіз.</target>
+        <target>Шолу сеансының бүкіл тарихын, парольдер мен cookie файлдарын кез келген уақытта бір түртумен өшіре аласыз.</target>
         <note>Description for the 'History' panel in the First Run tour.</note>
       </trans-unit>
       <trans-unit id="Intro.Slides.History.Title" xml:space="preserve">
         <source>Your history is history</source>
-        <target>Тарихыңыз тарих болып қалды</target>
+        <target>Шолу тарихы өткенде қалады</target>
         <note>Title for the third  panel 'History' in the First Run tour.</note>
       </trans-unit>
       <trans-unit id="Intro.Slides.Next.Button" xml:space="preserve">
@@ -76,12 +76,12 @@
       </trans-unit>
       <trans-unit id="Intro.Slides.Search.Description" xml:space="preserve">
         <source>Searching for something different? Choose a different search engine.</source>
-        <target>Басқа бірнәрсе іздедіңіз бе? Басқа іздеу жүйесін таңдаңыз.</target>
+        <target>Басқаша іздегіңіз келе ме? Басқа іздеу жүйесін таңдаңыз.</target>
         <note>Description for the 'Favorite Search Engine' panel in the First Run tour.</note>
       </trans-unit>
       <trans-unit id="Intro.Slides.Search.Title" xml:space="preserve">
         <source>Your search, your way</source>
-        <target>Сіздің іздеулеріңіз, сіздің жолыңызбен</target>
+        <target>Іздеу жүйесін өзіңіз таңдаңыз</target>
         <note>Title for the second  panel 'Search' in the First Run tour.</note>
       </trans-unit>
       <trans-unit id="Intro.Slides.Skip.Button" xml:space="preserve">
@@ -91,12 +91,12 @@
       </trans-unit>
       <trans-unit id="Intro.Slides.Welcome.Description" xml:space="preserve">
         <source>Take private browsing to the next level. Block ads and other content that can track you across sites and bog down page load times.</source>
-        <target>Жекелік шолудың келесі деңгейіне өтіңіз. Сайттар арасында сізді бақылайтын және парақтардың жүктелу уақытын арттыратын жарнама және басқа құраманы блоктаңыз.</target>
+        <target>Жекелік шолуды жақсартыңыз. Әртүрлі сайтта әрекеттеріңізді бақылайтын және беттердің жүктелуін баяулататын жарнама мен басқа мазмұнды бұғаттаңыз.</target>
         <note>Description for the 'Welcome' panel in the First Run tour.</note>
       </trans-unit>
       <trans-unit id="Intro.Slides.Welcome.Title" xml:space="preserve">
         <source>Power up your privacy</source>
-        <target>Жекелігіңізді күшейтіңіз</target>
+        <target>Жекелігіңізді жақсырақ қорғаңыз</target>
         <note>Title for the first panel 'Welcome' in the First Run tour.</note>
       </trans-unit>
     </body>
@@ -113,27 +113,27 @@
       </trans-unit>
       <trans-unit id="About.missionLabel" xml:space="preserve">
         <source>%@ is produced by Mozilla. Our mission is to foster a healthy, open Internet.</source>
-        <target>%@ жасаған Mozilla. Мақсатымыз - интернет денсаулығын және ашықтығын сақтау.</target>
+        <target>%@ браузерін Mozilla әзірледі. Мақсатымыз — Интернеттің ашық әрі салауатты орта болуына ықпал ету.</target>
         <note>Label on About screen. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="About.privateBullet1" xml:space="preserve">
         <source>Search and browse right in the app</source>
-        <target>Қолданба ішінен тікелей іздеу және шолу</target>
+        <target>Қолданбаның өзінде іздеңіз және вебті шолыңыз</target>
         <note>Label on About screen</note>
       </trans-unit>
       <trans-unit id="About.privateBullet2" xml:space="preserve">
         <source>Block trackers (or update settings to allow trackers)</source>
-        <target>Трекерлерді блоктаңыз (немесе, оларды рұқсат ету үшін, баптауларды жаңартыңыз)</target>
+        <target>Трекерлерді бұғаттаңыз (немесе баптаулардан оларға рұқсат беріңіз)</target>
         <note>Label on About screen</note>
       </trans-unit>
       <trans-unit id="About.privateBullet3" xml:space="preserve">
         <source>Erase to delete cookies as well as search and browsing history</source>
-        <target>Cookies және іздеу мен шолу тарихын кетіру үшін өшіріңіз</target>
+        <target>«Өшіру» батырмасымен cookie файлдары мен іздеу және шолу тарихын өшіріңіз</target>
         <note>Label on About screen</note>
       </trans-unit>
       <trans-unit id="About.privateBulletHeader" xml:space="preserve">
         <source>Use it as a private browser:</source>
-        <target>Оны жекелік браузері ретінде қолданыңыз:</target>
+        <target>Оны жекелік шолуға арналған браузер ретінде пайдаланыңыз:</target>
         <note>Label on About screen</note>
       </trans-unit>
       <trans-unit id="About.rowHelp" xml:space="preserve">
@@ -143,7 +143,7 @@
       </trans-unit>
       <trans-unit id="About.rowPrivacy" xml:space="preserve">
         <source>Privacy Notice</source>
-        <target>Жекелік ескертуі</target>
+        <target>Жекелік туралы ескерту</target>
         <note>Link to Privacy Notice in the About screen</note>
       </trans-unit>
       <trans-unit id="About.rowRights" xml:space="preserve">
@@ -153,22 +153,22 @@
       </trans-unit>
       <trans-unit id="About.rowTerms" xml:space="preserve">
         <source>Terms of Use</source>
-        <target>Қолдану шарттары</target>
+        <target>Пайдалану шарттары</target>
         <note>Label for row in About screen</note>
       </trans-unit>
       <trans-unit id="About.safariBullet1" xml:space="preserve">
         <source>Block trackers for improved privacy</source>
-        <target>Жекелікті арттыру үшін трекерлерді блоктаңыз</target>
+        <target>Жекелігіңізді жақсырақ қорғау үшін трекерлерді бұғаттаңыз</target>
         <note>Label on About screen</note>
       </trans-unit>
       <trans-unit id="About.safariBullet2" xml:space="preserve">
         <source>Block web fonts to reduce page size</source>
-        <target>Парақтар өлшемдерін азайту үшін веб қаріптерін блоктаңыз</target>
+        <target>Беттің көлемін азайту үшін веб-қаріптерді бұғаттаңыз</target>
         <note>Label on About screen</note>
       </trans-unit>
       <trans-unit id="About.safariBulletHeader" xml:space="preserve">
         <source>Use it as a Safari extension:</source>
-        <target>Оны Safari кеңейтуі ретінде қолданыңыз:</target>
+        <target>Оны Safari кеңейтімі ретінде пайдаланыңыз:</target>
         <note>Label on About screen</note>
       </trans-unit>
       <trans-unit id="About.title" xml:space="preserve">
@@ -178,37 +178,37 @@
       </trans-unit>
       <trans-unit id="About.topLabel" xml:space="preserve">
         <source>%@ puts you in control.</source>
-        <target>%@ басқаруды қолыңызға береді.</target>
+        <target>%@ браузерінде шолуды өзіңіз басқарасыз.</target>
         <note>Label on About screen. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="AddPass.Error.Dismiss" xml:space="preserve">
         <source>Ok</source>
-        <target>OК</target>
+        <target>ОК</target>
         <note>Button to dismiss the 'Add Pass Failed' alert.</note>
       </trans-unit>
       <trans-unit id="AddPass.Error.Message" xml:space="preserve">
         <source>An error occured while adding the pass to Wallet. Please try again later.</source>
-        <target>Парольді Wallet-ке қосу кезінде қате орын алды. Кейінірек қайталап көріңіз.</target>
+        <target>Рұқсатнаманы Wallet қолданбасына қосу кезінде қате орын алды. Кейінірек қайталап көріңіз.</target>
         <note>Message of the 'Add Pass Failed' alert.</note>
       </trans-unit>
       <trans-unit id="AddPass.Error.Title" xml:space="preserve">
         <source>Failed to Add Pass</source>
-        <target>Парольді қосу сәтсіз аяқталды</target>
+        <target>Рұқсатнаманы қосу сәтсіз аяқталды</target>
         <note>Title of the 'Add Pass Failed' alert.</note>
       </trans-unit>
       <trans-unit id="Authentication.reason" xml:space="preserve">
         <source>Authenticate to return to %@</source>
-        <target>%@ ішіне оралу үшін аутентификация</target>
+        <target>%@ қолданбасына оралу үшін жеке басыңызды растаңыз</target>
         <note>%@ is the app name (for example “Firefox Focus” or ”Firefox Klar”). Prompt shown to ask the user to use Touch ID, Face ID, or passcode to continue browsing after returning to the app.</note>
       </trans-unit>
       <trans-unit id="Autocomplete.addCustomUrl" xml:space="preserve">
         <source>Add Custom URL</source>
-        <target>Таңдауыңызша URL қосу</target>
+        <target>Арнайы URL адресін қосу</target>
         <note>Label for button to add a custom URL</note>
       </trans-unit>
       <trans-unit id="Autocomplete.addCustomUrlError" xml:space="preserve">
         <source>Double-check the URL you entered.</source>
-        <target>Енгізілген URL тексеріңіз.</target>
+        <target>Енгізген URL адресін қайта тексеріңіз.</target>
         <note>Label for error state when entering an invalid URL</note>
       </trans-unit>
       <trans-unit id="Autocomplete.addCustomUrlExample" xml:space="preserve">
@@ -218,27 +218,27 @@
       </trans-unit>
       <trans-unit id="Autocomplete.addCustomUrlLabel" xml:space="preserve">
         <source>URL to add</source>
-        <target>Қосылатын URL</target>
+        <target>Қосылатын URL адресі</target>
         <note>Label for the input to add a custom URL</note>
       </trans-unit>
       <trans-unit id="Autocomplete.addCustomUrlPlaceholder" xml:space="preserve">
         <source>Paste or enter URL</source>
-        <target>URL кірістіріңіз немесе енгізіңіз</target>
+        <target>URL адресін кірістіріңіз немесе енгізіңіз</target>
         <note>Placeholder for the input field to add a custom URL</note>
       </trans-unit>
       <trans-unit id="Autocomplete.addCustomUrlWithPlus" xml:space="preserve">
         <source>+ Add Custom URL</source>
-        <target>+ Таңдауыңызша URL қосу</target>
+        <target>+ Арнайы URL адресін қосу</target>
         <note>Label for button to add a custom URL with the + prefix</note>
       </trans-unit>
       <trans-unit id="Autocomplete.customUrlAdded" xml:space="preserve">
         <source>New Custom URL added.</source>
-        <target>Жаңа таңдауыңызша URL қосылды.</target>
+        <target>Жаңа URL адресі қосылды.</target>
         <note>Label for toast alerting a custom URL has been added</note>
       </trans-unit>
       <trans-unit id="Autocomplete.defaultDescriptoin" xml:space="preserve">
         <source>Enable to have %@ autocomplete over 450 popular URLs in the address bar.</source>
-        <target>%@ адрестік жолақта 450-ден астам әйгілі URL-ді автотолықтыру үшін іске қосыңыз.</target>
+        <target>%@ қолданбасы адрес жолағында 450-ден астам танымал URL адресін автотолтырсын десеңіз, осы баптауды қосыңыз.</target>
         <note>Description for enabling or disabling the default list. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Autocomplete.disabled" xml:space="preserve">
@@ -248,12 +248,12 @@
       </trans-unit>
       <trans-unit id="Autocomplete.duplicateUrl" xml:space="preserve">
         <source>URL already exists</source>
-        <target>URL бар болып тұр</target>
+        <target>Бұл URL адресі бұрыннан бар</target>
         <note>Label for toast alerting that the custom URL being added is a duplicate</note>
       </trans-unit>
       <trans-unit id="Autocomplete.emptyState" xml:space="preserve">
         <source>No Custom URLs to display</source>
-        <target>Көрсету үшін таңдауыңызша URL-дер жоқ</target>
+        <target>Көрсетілетін арнайы URL адрестері жоқ</target>
         <note>Label for button to add a custom URL</note>
       </trans-unit>
       <trans-unit id="Autocomplete.enabled" xml:space="preserve">
@@ -273,22 +273,22 @@
       </trans-unit>
       <trans-unit id="Autocomplete.mySitesDesc" xml:space="preserve">
         <source>Enable to have %@ autocomplete your favorite URLs.</source>
-        <target>%@ сіздің таңдамалы URL автотолықтыруды іске қосу.</target>
+        <target>%@ қолданбасы таңдаулы URL адрестеріңізді автотолтырсын десеңіз, осы баптауды қосыңыз.</target>
         <note>Description for adding and managing custom autocomplete URLs. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Autocomplete.topSites" xml:space="preserve">
         <source>Top Sites</source>
-        <target>Үздік сайттар</target>
+        <target>Танымал сайттар</target>
         <note>Label for enabling or disabling top sites</note>
       </trans-unit>
       <trans-unit id="BiometricAuthentication.UnlockButton.Title" xml:space="preserve">
         <source>Unlock</source>
-        <target>Босату</target>
+        <target>Құлыпты ашу</target>
         <note>Title for the action button shown on the Splash Screen which gives the user the ability to log in with biometrics.</note>
       </trans-unit>
       <trans-unit id="BiometricPrompt.newSession" xml:space="preserve">
         <source>New Session</source>
-        <target>Жаңа сессия</target>
+        <target>Жаңа сеанс</target>
         <note>Create a new session after failing a biometric check</note>
       </trans-unit>
       <trans-unit id="Browser.backLabel" xml:space="preserve">
@@ -298,7 +298,7 @@
       </trans-unit>
       <trans-unit id="Browser.copyMenuLabel" xml:space="preserve">
         <source>Copy</source>
-        <target>Көшіріп алу</target>
+        <target>Көшіру</target>
         <note>Copy URL button in URL long press menu</note>
       </trans-unit>
       <trans-unit id="Browser.forwardLabel" xml:space="preserve">
@@ -333,7 +333,7 @@
       </trans-unit>
       <trans-unit id="Error.tryAgainButton" xml:space="preserve">
         <source>Try again</source>
-        <target>Қайтадан көріңіз</target>
+        <target>Қайталап көру</target>
         <note>Button label to reload the error page</note>
       </trans-unit>
       <trans-unit id="ExternalAppLink.cancelTitle" xml:space="preserve">
@@ -343,7 +343,7 @@
       </trans-unit>
       <trans-unit id="ExternalAppLink.messageTitle" xml:space="preserve">
         <source>%@ wants to open another App</source>
-        <target>%@ басқа қолданбаны ашқысы келеді</target>
+        <target>%@ қолданбасы басқа қолданбаны ашқысы келеді</target>
         <note>Dialog title used for opening an external app from Focus. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="ExternalAppLink.openTitle" xml:space="preserve">
@@ -358,22 +358,22 @@
       </trans-unit>
       <trans-unit id="ExternalLink.emailButton" xml:space="preserve">
         <source>Email</source>
-        <target>Эл. пошта</target>
+        <target>Эл. хат жіберу</target>
         <note>Button label in mailto: dialog to send an email. Test page: https://people-mozilla.org/~bnicholson/test/schemes.html</note>
       </trans-unit>
       <trans-unit id="FindInPage.Done" xml:space="preserve">
         <source>Find in page done</source>
-        <target>Беттен табу аяқталды</target>
+        <target>Беттен іздеуді аяқтау</target>
         <note>Accessibility label for done button in Find in Page Toolbar.</note>
       </trans-unit>
       <trans-unit id="FindInPage.NextResult" xml:space="preserve">
         <source>Find next in page</source>
-        <target>Беттен келесіні табу</target>
+        <target>Беттен келесі сәйкестікті табу</target>
         <note>Accessibility label for next result button in Find in Page Toolbar.</note>
       </trans-unit>
       <trans-unit id="FindInPage.PreviousResult" xml:space="preserve">
         <source>Find previous in page</source>
-        <target>Беттен алдыңғыны табу</target>
+        <target>Беттен алдыңғы сәйкестікті табу</target>
         <note>Accessibility label for previous result button in Find in Page Toolbar.</note>
       </trans-unit>
       <trans-unit id="FirstRun.lastSlide.buttonLabel" xml:space="preserve">
@@ -383,7 +383,7 @@
       </trans-unit>
       <trans-unit id="FirstRun.messageLabelTagline" xml:space="preserve">
         <source>Browse like no one’s watching.</source>
-        <target>Бақылаудан қорықпай-ақ интернетті шолыңыз.</target>
+        <target>Интернетті ешкім бақылап отырмағандай шолыңыз.</target>
         <note>Message label on the first run screen</note>
       </trans-unit>
       <trans-unit id="Menu.Close" xml:space="preserve">
@@ -393,12 +393,12 @@
       </trans-unit>
       <trans-unit id="Network.Offline.ErrorMessage" xml:space="preserve">
         <source>The Internet connection appears to be offline.</source>
-        <target>Интернет байланысы желіден тыс сияқты.</target>
+        <target>Интернет байланысы үзілген сияқты.</target>
         <note>Error message shown when no internet connection is available</note>
       </trans-unit>
       <trans-unit id="Network.Offline.RetryButton" xml:space="preserve">
         <source>Try Again</source>
-        <target>Қайтадан көру</target>
+        <target>Қайталап көру</target>
         <note>Button text for retrying network connection</note>
       </trans-unit>
       <trans-unit id="NewOnboarding.Button.Title.V2" xml:space="preserve">
@@ -408,7 +408,7 @@
       </trans-unit>
       <trans-unit id="NewOnboarding.Subtitle.V2" xml:space="preserve">
         <source>Fast. Private. No Distractions.</source>
-        <target>Жылдам. Жеке. Ешқандай алаңдаушылығы жоқ.</target>
+        <target>Жылдам. Жекелігіңіз қорғалған. Алаңдататын ештеңе жоқ.</target>
         <note>Text for a label that indicates the subtitle for the onboarding screen version 2.</note>
       </trans-unit>
       <trans-unit id="Onboarding.Button.Title" xml:space="preserve">
@@ -423,12 +423,12 @@
       </trans-unit>
       <trans-unit id="Onboarding.DefaultBrowser.FirstSubtitle.V2" xml:space="preserve">
         <source>We clear your history when you close the app for extra privacy.</source>
-        <target>Қосымша жекелік үшін сіз қолданбаны жапқан кезде тарихыңызды тазартамыз.</target>
+        <target>Жекелігіңізді жақсырақ қорғау үшін қолданба жабылғанда шолу тарихын тазартамыз.</target>
         <note>Text for a label that indicates the first subtitle for the default browser onboarding screen version 2.</note>
       </trans-unit>
       <trans-unit id="Onboarding.DefaultBrowser.SecondSubtitle.V2" xml:space="preserve">
         <source>Make %@ your default to protect your data with every link you open.</source>
-        <target>Әрбір ашылған сілтеме кезінде деректеріңізді қорғау үшін %@ өнімін негізгі етіп орнатыңыз.</target>
+        <target>Ашқан әр сілтемеде деректеріңізді қорғау үшін %@ қолданбасын негізгі браузер ретінде орнатыңыз.</target>
         <note>Text for a label that indicates the second subtitle for the default browser onboarding screen version 2. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Onboarding.DefaultBrowser.Title.V2" xml:space="preserve">
@@ -438,52 +438,52 @@
       </trans-unit>
       <trans-unit id="Onboarding.DefaultBrowser.TopButtonTitle.V2" xml:space="preserve">
         <source>Set as Default Browser</source>
-        <target>Негізгі браузер қылу</target>
+        <target>Негізгі браузер ретінде орнату</target>
         <note>Text for a label that indicates the title of the top button from the default browser onboarding screen version 2.</note>
       </trans-unit>
       <trans-unit id="Onboarding.History.Description" xml:space="preserve">
         <source>Erase your browsing history, passwords, cookies, and prevent unwanted ads from following you in a simple click!</source>
-        <target>Қарапайым шерту арқылы шолу тарихын, парольдер, cookie файлдарын өшіріңіз және қажетсіз жарнамалардың сіздің соңыңыздан еруін болдырмаңыз!</target>
+        <target>Бір түртумен шолу тарихын, парольдер мен cookie файлдарын өшіріп, қажетсіз жарнамалардың сізді бақылауына жол бермеңіз!</target>
         <note>Text for a label that indicates the description of history section from onboarding screen.</note>
       </trans-unit>
       <trans-unit id="Onboarding.History.Title" xml:space="preserve">
         <source>Your history doesn’t follow you</source>
-        <target>Сіздің тарихыңыз сіздің соңыңыздан ермейді</target>
+        <target>Шолу тарихыңыз артыңыздан ермейді</target>
         <note>Text for a label that indicates the title of history section from onboarding screen.</note>
       </trans-unit>
       <trans-unit id="Onboarding.Incognito.Description" xml:space="preserve">
         <source>%@ is a dedicated privacy browser with tracking protection and content blocking.</source>
-        <target>%@ – бақылаудан қорғанысы және құраманы бұғаттау мүмкіндігі бар арнайы жекелік браузері.</target>
+        <target>%@ — жекелік шолуға арналған, бақылаудан қорғайтын және мазмұнды бұғаттайтын браузер.</target>
         <note>Text for a label that indicates the description of incognito section from onboarding screen. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Onboarding.Incognito.Title" xml:space="preserve">
         <source>More than just incognito</source>
-        <target>Жай ғана инкогнито режимінен артық</target>
+        <target>Инкогнито режимінен де көп мүмкіндік</target>
         <note>Text for a label that indicates the title of incognito section from onboarding screen.</note>
       </trans-unit>
       <trans-unit id="Onboarding.PrivacyNotice.LinkText" xml:space="preserve">
         <source>Privacy Notice</source>
-        <target>Жекелік ескертуі</target>
+        <target>Жекелік туралы ескерту</target>
         <note>Used as a text for the link in Onboarding.PrivacyNotice.Text.</note>
       </trans-unit>
       <trans-unit id="Onboarding.PrivacyNotice.Text" xml:space="preserve">
         <source>Firefox cares about your privacy. Read more in %@.</source>
-        <target>Firefox сіздің жекелігіңізге мән береді. Толығырақ біздің %@ бөлімінен оқыңыз.</target>
+        <target>Firefox жекелігіңізді қорғауға мән береді. Толығырақ «%@» құжатынан біліңіз.</target>
         <note>Text that describes Firefox's commitment to privacy. %@ is a link using Onboarding.PrivacyNotice.LinkText as text.</note>
       </trans-unit>
       <trans-unit id="Onboarding.Protection.Description" xml:space="preserve">
         <source>Configure settings so you can decide how much or how little you share.</source>
-        <target>Қаншалықты көп немесе аз бөлісетініңізді баптаулардан басқарыңыз.</target>
+        <target>Қандай деректермен бөлісетініңізді баптаулардан өзіңіз таңдаңыз.</target>
         <note>Text for a label that indicates the description of protection section from onboarding screen.</note>
       </trans-unit>
       <trans-unit id="Onboarding.Protection.Title" xml:space="preserve">
         <source>Protection at your own discretion</source>
-        <target>Өз қалауыңыз бойынша қорғаныс</target>
+        <target>Қорғанысты өзіңіз реттеңіз</target>
         <note>Text for a label that indicates the title of protection section from onboarding screen.</note>
       </trans-unit>
       <trans-unit id="Onboarding.Subtitle" xml:space="preserve">
         <source>Take your private browsing to the next level.</source>
-        <target>Жекелік шолуды келесі деңгейге көтеріңіз.</target>
+        <target>Жекелік шолуды жақсартыңыз.</target>
         <note>Text for a label that indicates the subtitle for onboarding screen.</note>
       </trans-unit>
       <trans-unit id="Onboarding.TermsOfUse.ButtonText" xml:space="preserve">
@@ -508,42 +508,42 @@
       </trans-unit>
       <trans-unit id="Onboarding.TermsOfUse.Subtitle" xml:space="preserve">
         <source>Fast. Private. No distractions.</source>
-        <target>Жылдам. Жеке. Ешқандай алаңдаушылық жоқ.</target>
+        <target>Жылдам. Жекелігіңіз қорғалған. Алаңдататын ештеңе жоқ.</target>
         <note>Subtitle for the Terms of Use screen during onboarding.</note>
       </trans-unit>
       <trans-unit id="Onboarding.TermsOfUse.Text" xml:space="preserve">
         <source>By continuing, you agree to %@.</source>
-        <target>Жалғастыру арқылы сіз %@ шарттарымен келісесіз.</target>
+        <target>Жалғастырсаңыз, «%@» құжатымен келісесіз.</target>
         <note>Text that describes the agreement to the Firefox Terms of Use. %@ is a link using Onboarding.TermsOfUse.LinkText as text.</note>
       </trans-unit>
       <trans-unit id="Onboarding.TermsOfUse.Title" xml:space="preserve">
         <source>Welcome to %@</source>
-        <target>%@ өніміне қош келдіңіз</target>
+        <target>%@ қолданбасына қош келдіңіз</target>
         <note>Title for the Terms of Use screen during onboarding. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Onboarding.Title" xml:space="preserve">
         <source>Welcome to Firefox %@!</source>
-        <target>Firefox %@ ішіне қош келдіңіз!</target>
+        <target>Firefox %@ браузеріне қош келдіңіз!</target>
         <note>Text for a label that indicates the title for onboarding screen. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Safari.instructionsContentBlockers" xml:space="preserve">
         <source>Tap Safari, then select Content Blockers</source>
-        <target>Safari басып, Құраманы блоктау ережелерін таңдаңыз</target>
+        <target>Safari бөлімін түртіп, «Мазмұнды бұғаттаушылар» тармағын таңдаңыз</target>
         <note>Label for instructions to enable Safari, shown when enabling Safari Integration in Settings</note>
       </trans-unit>
       <trans-unit id="Safari.instructionsEnable" xml:space="preserve">
         <source>Enable %@</source>
-        <target>%@ рұқсат етіңіз</target>
+        <target>%@ кеңейтімін іске қосыңыз</target>
         <note>Label for instructions to enable Safari, shown when enabling Safari Integration in Settings. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Safari.instructionsExtentions" xml:space="preserve">
         <source>Select Safari, then select Extensions</source>
-        <target>Safari таңдаңыз, содан кейін Кеңейтулерді таңдаңыз</target>
+        <target>Safari бөлімін, содан кейін «Кеңейтімдер» тармағын таңдаңыз</target>
         <note>Label for instructions to enable extensions in Safari, shown when enabling Safari Integration in Settings</note>
       </trans-unit>
       <trans-unit id="Safari.instructionsNotEnabled" xml:space="preserve">
         <source>%@ is not enabled.</source>
-        <target>%@ іске қосылмаған.</target>
+        <target>%@ кеңейтімі іске қосылмаған.</target>
         <note>Error label when the blocker is not enabled, shown in the intro and main app when disabled. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Safari.instructionsOpen" xml:space="preserve">
@@ -563,7 +563,7 @@
       </trans-unit>
       <trans-unit id="SearchEngine.addEngineError" xml:space="preserve">
         <source>That didn’t work. Try replacing the search term with this: %s.</source>
-        <target>Бұл жасамады. Іздеу ұғымын келесімен алмастырып көріңіз: %s.</target>
+        <target>Іздеу жүйесі қосылмады. Іздеу сөзінің орнына %s қойып көріңіз.</target>
         <note>Label for error state when entering an invalid search engine URL. %s is a search term in a URL.</note>
       </trans-unit>
       <trans-unit id="SearchSuggestions.promptDisable" xml:space="preserve">
@@ -578,7 +578,7 @@
       </trans-unit>
       <trans-unit id="SearchSuggestions.promptMessage" xml:space="preserve">
         <source>To get suggestions, %@ needs to send what you type in the address bar to the search engine.</source>
-        <target>Іздеу ұсыныстарын алу үшін, %@ сіз адрестік жолақта терген нәрсені іздеу жүйесіне жіберуі тиіс.</target>
+        <target>Іздеу ұсыныстарын алу үшін %@ қолданбасы адрес жолағына енгізген мәтінді іздеу жүйесіне жіберуі керек.</target>
         <note>%@ is the app name (for example “Firefox Focus” or ”Firefox Klar”). Label for search suggestions prompt message</note>
       </trans-unit>
       <trans-unit id="SearchSuggestions.promptTitle" xml:space="preserve">
@@ -588,7 +588,7 @@
       </trans-unit>
       <trans-unit id="Settings.DailyUsagePing.Message" xml:space="preserve">
         <source>This helps Mozilla to estimate active users.</source>
-        <target>Бұл Mozilla-ға белсенді пайдаланушылар санын бағалауға көмектеседі.</target>
+        <target>Бұл Mozilla-ға белсенді пайдаланушылардың шамамен қанша екенін анықтауға көмектеседі.</target>
         <note>On the Settings screen, this is the subtitle text for a toggle which controls sending daily usage ping.</note>
       </trans-unit>
       <trans-unit id="Settings.DailyUsagePing.Title" xml:space="preserve">
@@ -608,12 +608,12 @@
       </trans-unit>
       <trans-unit id="Settings.Search.InstalledSearchEngines" xml:space="preserve">
         <source>INSTALLED SEARCH ENGINES</source>
-        <target>ОРНАТЫЛҒАН ІЗДЕУ ЖҮЙЕЛЕРІ</target>
+        <target>Орнатылған іздеу жүйелері</target>
         <note>Header for rows of installed search engines</note>
       </trans-unit>
       <trans-unit id="Settings.Search.NameToDisplay" xml:space="preserve">
         <source>Name to display</source>
-        <target>Көрсетілетін аты</target>
+        <target>Көрсетілетін атау</target>
         <note>Label for input field for the name of the search engine to be added</note>
       </trans-unit>
       <trans-unit id="Settings.Search.NewSearchEngineAdded" xml:space="preserve">
@@ -628,7 +628,7 @@
       </trans-unit>
       <trans-unit id="Settings.Search.SearchEngineName" xml:space="preserve">
         <source>Search engine name</source>
-        <target>Іздеу жүйесінің аты</target>
+        <target>Іздеу жүйесінің атауы</target>
         <note>Placeholder text for input of new search engine name</note>
       </trans-unit>
       <trans-unit id="Settings.Search.SearchTemplate" xml:space="preserve">
@@ -638,17 +638,17 @@
       </trans-unit>
       <trans-unit id="Settings.Search.SearchTemplatePlaceholder" xml:space="preserve">
         <source>Paste or enter search string. If necessary, replace search term with: %s.</source>
-        <target>Іздеу жолын кірістіріңіз немесе енгізіңіз. Керек болса, іздеу ұғымын келесімен алмастырыңыз: %s.</target>
+        <target>Іздеу жолын кірістіріңіз немесе енгізіңіз. Қажет болса, іздеу сөзінің орнына %s қойыңыз.</target>
         <note>Placeholder text for input of new search engine template</note>
       </trans-unit>
       <trans-unit id="Settings.autocompleteSection" xml:space="preserve">
         <source>URL Autocomplete</source>
-        <target>URL автотолықтыру</target>
+        <target>URL адрестерін автотолтыру</target>
         <note>Title for the URL Autocomplete row</note>
       </trans-unit>
       <trans-unit id="Settings.blockOtherMessage" xml:space="preserve">
         <source>Blocking other content trackers may break some videos and web pages.</source>
-        <target>Басқа трекерлерді блоктау кейбір видео және веб парақтарының жұмысына кері әсерін тигізуі мүмкін.</target>
+        <target>Басқа мазмұн трекерлерін бұғаттасаңыз, кейбір видеолар ойнатылмауы немесе веб-беттер дұрыс жұмыс істемеуі мүмкін.</target>
         <note>Alert message shown when toggling the Content blocker</note>
       </trans-unit>
       <trans-unit id="Settings.blockOtherNo2" xml:space="preserve">
@@ -658,37 +658,37 @@
       </trans-unit>
       <trans-unit id="Settings.blockOtherYes2" xml:space="preserve">
         <source>Block Content Trackers</source>
-        <target>Мазмұндық трекерлерді блоктау</target>
+        <target>Мазмұн трекерлерін бұғаттау</target>
         <note>Button label for accepting Content blocker alert</note>
       </trans-unit>
       <trans-unit id="Settings.darkTheme" xml:space="preserve">
         <source>Dark</source>
-        <target>Күңгірт</target>
+        <target>Күңгірт түсті</target>
         <note>Dark theme option in settings menu</note>
       </trans-unit>
       <trans-unit id="Settings.detailTextCrashReports.V2" xml:space="preserve">
         <source>This helps us diagnose and fix issues with the browser.</source>
-        <target>Бұл браузердегі ақауларды анықтауға және түзетуге көмектеседі.</target>
+        <target>Бұл браузердегі ақауларды анықтап, түзетуге көмектеседі.</target>
         <note>Description associated with the Crash Reports toggle on settings screen</note>
       </trans-unit>
       <trans-unit id="Settings.detailTextRollouts" xml:space="preserve">
         <source>%@ will improve features, performance, and stability between updates. Changes applied remotely.</source>
-        <target>%@ жаңартулар арасында мүмкіндіктерді, өнімділікті және тұрақтылықты жақсартады. Өзгерістер қашықтан іске асырылады.</target>
+        <target>%@ қолданбасының мүмкіндіктері, өнімділігі мен тұрақтылығы жаңартулар арасында да жақсарады. Өзгерістер қашықтан енгізіледі.</target>
         <note>Description associated to the Rollouts toggle on the settings screen. %@ is the app name (for example "Firefox Focus" or "Firefox Klar").</note>
       </trans-unit>
       <trans-unit id="Settings.detailTextSearchSuggestion" xml:space="preserve">
         <source>%@ will send what you type in the address bar to your search engine.</source>
-        <target>%@ сіз адрестік жолақта терген нәрсені сіздің іздеу жүйеңізге жіберетін болады.</target>
+        <target>Адрес жолағына енгізген мәтінді %@ қолданбасы іздеу жүйеңізге жібереді.</target>
         <note>Description associated to the Search Suggestions toggle on main screen. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Settings.detailTextSendUsageData" xml:space="preserve">
         <source>Mozilla strives to collect only what we need to provide and improve %@ for everyone.</source>
-        <target>Mozilla тек %@ әркім үшін ұсыну және жақсарту мақсатында керек деректерді жинауға тырысады.</target>
+        <target>Mozilla %@ қолданбасын баршаға ұсынуға және оны жақсартуға қажет деректерді ғана жинауға тырысады.</target>
         <note>Description associated to the Send Usage Data toggle on main screen. %@ is the app name (for example "Firefox Focus" or "Firefox Klar").</note>
       </trans-unit>
       <trans-unit id="Settings.detailTextSendUsageData.v2" xml:space="preserve">
         <source>Mozilla strives to collect only what we need to provide and improve %@ for everyone.</source>
-        <target>Mozilla тек %@ әркім үшін ұсыну және жақсарту мақсатында керек деректерді жинауға тырысады.</target>
+        <target>Mozilla %@ қолданбасын баршаға ұсынуға және оны жақсартуға қажет деректерді ғана жинауға тырысады.</target>
         <note>Description associated to the Send Usage Data toggle on main screen. %@ is the app name (for example "Firefox Focus" or "Firefox Klar").</note>
       </trans-unit>
       <trans-unit id="Settings.general" xml:space="preserve">
@@ -713,12 +713,12 @@
       </trans-unit>
       <trans-unit id="Settings.rate" xml:space="preserve">
         <source>Rate %@</source>
-        <target>%@ бағалау</target>
+        <target>%@ қолданбасын бағалау</target>
         <note>%@ is the app name (for example “Firefox Focus” or ”Firefox Klar”). Title displayed in the settings screen that, when tapped, allows the user to leave a review for the app on the app store.</note>
       </trans-unit>
       <trans-unit id="Settings.safariTitle" xml:space="preserve">
         <source>SAFARI INTEGRATION</source>
-        <target>SAFARI-МЕН ИНТЕГРАЦИЯ</target>
+        <target>Safari-мен интеграция</target>
         <note>Label for Safari integration section</note>
       </trans-unit>
       <trans-unit id="Settings.screenTitle" xml:space="preserve">
@@ -738,7 +738,7 @@
       </trans-unit>
       <trans-unit id="Settings.searchTitle2" xml:space="preserve">
         <source>SEARCH</source>
-        <target>ІЗДЕУ</target>
+        <target>Іздеу</target>
         <note>Title for the search selection screen</note>
       </trans-unit>
       <trans-unit id="Settings.sectionMozilla" xml:space="preserve">
@@ -748,17 +748,17 @@
       </trans-unit>
       <trans-unit id="Settings.sectionPrivacy" xml:space="preserve">
         <source>PRIVACY</source>
-        <target>ЖЕКЕЛІК</target>
+        <target>Жекелік</target>
         <note>Section label for privacy toggles</note>
       </trans-unit>
       <trans-unit id="Settings.setAsDefaultBrowser" xml:space="preserve">
         <source>Set as Default Browser</source>
-        <target>Негізгі браузер қылу</target>
+        <target>Негізгі браузер ретінде орнату</target>
         <note>Label title for set as default browser row</note>
       </trans-unit>
       <trans-unit id="Settings.setAsDefaultBrowserDescription" xml:space="preserve">
         <source>Set links from websites, emails and messages to open automatically in %@.</source>
-        <target>Веб-сайттар, эл. пошта хаттары және хабарламалардан сілтемелерді %@ ішінде автоматты түрде ашылатындай етіп баптау.</target>
+        <target>Веб-сайттардағы, эл. хаттардағы және хабарламалардағы сілтемелер автоматты түрде %@ браузерінде ашылатын етіп баптаңыз.</target>
         <note>%@ is the app name (for example “Firefox Focus” or ”Firefox Klar”). Description for set as default browser option.</note>
       </trans-unit>
       <trans-unit id="Settings.systemTheme" xml:space="preserve">
@@ -773,7 +773,7 @@
       </trans-unit>
       <trans-unit id="Settings.themePicker" xml:space="preserve">
         <source>Theme Picker</source>
-        <target>Темалар таңдаушысы</target>
+        <target>Тема таңдау</target>
         <note>Header for manual theme section in settings menu</note>
       </trans-unit>
       <trans-unit id="Settings.toggleBlockAds2" xml:space="preserve">
@@ -788,7 +788,7 @@
       </trans-unit>
       <trans-unit id="Settings.toggleBlockFonts" xml:space="preserve">
         <source>Block web fonts</source>
-        <target>Веб қаріптерін блоктау</target>
+        <target>Веб-қаріптерді бұғаттау</target>
         <note>Label for toggle on main screen</note>
       </trans-unit>
       <trans-unit id="Settings.toggleBlockOther2" xml:space="preserve">
@@ -798,32 +798,32 @@
       </trans-unit>
       <trans-unit id="Settings.toggleBlockSocial2" xml:space="preserve">
         <source>Social</source>
-        <target>Әлеуметтік</target>
+        <target>Әлеуметтік желілер</target>
         <note>Label for the checkbox to toggle Social trackers</note>
       </trans-unit>
       <trans-unit id="Settings.toggleCrashReports" xml:space="preserve">
         <source>Automatically Send Crash Reports</source>
-        <target>Құлау хабарламаларын автоматты түрде жіберу</target>
+        <target>Браузердің істен шығуы туралы есептерді автоматты түрде жіберу</target>
         <note>Label for Crash Reports toggle on settings screen</note>
       </trans-unit>
       <trans-unit id="Settings.toggleFaceID" xml:space="preserve">
         <source>Use Face ID to unlock app</source>
-        <target>Қолданбаны босату үшін Face ID қолданыңыз</target>
+        <target>Қолданба құлпын Face ID арқылы ашу</target>
         <note>Label for toggle on settings screen</note>
       </trans-unit>
       <trans-unit id="Settings.toggleFaceIDDescription" xml:space="preserve">
         <source>Face ID can unlock %@ if a URL is already open in the app</source>
-        <target>Face ID %@ бұғаттауын URL қолданбана ашық тұрған кезде босата алады</target>
+        <target>Қолданбада веб-бет ашық тұрса, %@ қолданбасының құлпын Face ID арқылы ашуға болады</target>
         <note>%@ is the app name (for example “Firefox Focus” or ”Firefox Klar”). Description for 'Enable Face ID' displayed under its respective toggle in the settings menu.</note>
       </trans-unit>
       <trans-unit id="Settings.toggleHomeScreenTips" xml:space="preserve">
         <source>Show home screen tips</source>
-        <target>Үй парағында кеңестерді көрсету</target>
+        <target>Негізгі экранда кеңестерді көрсету</target>
         <note>Show home screen tips toggle label on settings screen</note>
       </trans-unit>
       <trans-unit id="Settings.toggleRollouts" xml:space="preserve">
         <source>Allow Remote Improvements</source>
-        <target>Қашықтан жақсартуларға рұқсат беру</target>
+        <target>Қашықтан жақсартуға рұқсат беру</target>
         <note>Label for Rollouts toggle on the settings screen</note>
       </trans-unit>
       <trans-unit id="Settings.toggleSafari" xml:space="preserve">
@@ -833,17 +833,17 @@
       </trans-unit>
       <trans-unit id="Settings.toggleSendUsageData" xml:space="preserve">
         <source>Send usage data</source>
-        <target>Қолдану деректерін жіберу</target>
+        <target>Пайдалану деректерін жіберу</target>
         <note>Label for Send Usage Data toggle on main screen</note>
       </trans-unit>
       <trans-unit id="Settings.toggleTouchID" xml:space="preserve">
         <source>Use Touch ID to unlock app</source>
-        <target>Қолданбаны босату үшін Touch ID қолданыңыз</target>
+        <target>Қолданба құлпын Touch ID арқылы ашу</target>
         <note>Label for toggle on settings screen</note>
       </trans-unit>
       <trans-unit id="Settings.toggleTouchIDDescription" xml:space="preserve">
         <source>Touch ID can unlock %@ if a URL is already open in the app</source>
-        <target>Touch ID %@ бұғаттауын URL қолданбана ашық тұрған кезде босата алады</target>
+        <target>Қолданбада веб-бет ашық тұрса, %@ қолданбасының құлпын Touch ID арқылы ашуға болады</target>
         <note>%@ is the app name (for example “Firefox Focus” or ”Firefox Klar”). Description for 'Enable Touch ID' displayed under its respective toggle in the settings menu.</note>
       </trans-unit>
       <trans-unit id="Settings.trackingProtectionOff" xml:space="preserve">
@@ -858,12 +858,12 @@
       </trans-unit>
       <trans-unit id="Settings.useSystemTheme" xml:space="preserve">
         <source>Use System Light/Dark Mode</source>
-        <target>Жүйелік ашық/қараңғы режимді пайдалану</target>
+        <target>Жүйенің ашық немесе күңгірт режимін пайдалану</target>
         <note>Value for theme toggle in settings menu</note>
       </trans-unit>
       <trans-unit id="Settinsg.siriShortcutsTitle" xml:space="preserve">
         <source>SIRI SHORTCUTS</source>
-        <target>SIRI ЖАРЛЫҚТАРЫ</target>
+        <target>Siri жарлықтары</target>
         <note>Title for settings section to enable different Siri Shortcuts.</note>
       </trans-unit>
       <trans-unit id="ShareMenu.AddToShortcuts" xml:space="preserve">
@@ -878,7 +878,7 @@
       </trans-unit>
       <trans-unit id="ShareMenu.FindInPage" xml:space="preserve">
         <source>Find in Page</source>
-        <target>Беттен табу</target>
+        <target>Беттен іздеу</target>
         <note>Text for the share menu option when a user wants to open the find in page menu</note>
       </trans-unit>
       <trans-unit id="ShareMenu.RemoveFromShortcuts" xml:space="preserve">
@@ -893,17 +893,17 @@
       </trans-unit>
       <trans-unit id="ShareMenu.RequestDesktop" xml:space="preserve">
         <source>Request Desktop Site</source>
-        <target>Сайттың толық нұсқасы</target>
+        <target>Сайттың компьютерлік нұсқасын ашу</target>
         <note>Text for the share menu option when a user wants to reload the site as a desktop</note>
       </trans-unit>
       <trans-unit id="ShareMenu.RequestMobile" xml:space="preserve">
         <source>Request Mobile Site</source>
-        <target>Сайттың мобильді нұсқасы</target>
+        <target>Сайттың мобильді нұсқасын ашу</target>
         <note>Text for the share menu option when a user wants to reload the site as a mobile device</note>
       </trans-unit>
       <trans-unit id="ShareMenu.ShareOpenChrome" xml:space="preserve">
         <source>Open in Chrome</source>
-        <target>Chrome көмегімен ашу</target>
+        <target>Chrome браузерінде ашу</target>
         <note>Text for the share menu option when a user wants to open the current website in the Chrome app.</note>
       </trans-unit>
       <trans-unit id="ShareMenu.ShareOpenDefaultBrowser" xml:space="preserve">
@@ -913,7 +913,7 @@
       </trans-unit>
       <trans-unit id="ShareMenu.ShareOpenFirefox" xml:space="preserve">
         <source>Open in Firefox</source>
-        <target>Firefox көмегімен ашу</target>
+        <target>Firefox браузерінде ашу</target>
         <note>Text for the share menu option when a user wants to open the current website in the Firefox app.</note>
       </trans-unit>
       <trans-unit id="ShareMenu.ShareOpenLink" xml:space="preserve">
@@ -923,7 +923,7 @@
       </trans-unit>
       <trans-unit id="ShareMenu.SharePage" xml:space="preserve">
         <source>Share Page With…</source>
-        <target>Бетті көмегімен бөлісу…</target>
+        <target>Бетпен бөлісу…</target>
         <note>Text for the share menu option when a user wants to share the current website they are on through another app.</note>
       </trans-unit>
       <trans-unit id="ShortcutView.RemoveFromShortcuts" xml:space="preserve">
@@ -933,7 +933,7 @@
       </trans-unit>
       <trans-unit id="ShortcutView.Rename" xml:space="preserve">
         <source>Rename Shortcut</source>
-        <target>Жарлық атын өзгерту</target>
+        <target>Жарлықтың атауын өзгерту</target>
         <note>Text for the long press on a shortcut rename option in context menu.</note>
       </trans-unit>
       <trans-unit id="ShortcutView.RenameShortcutAlertPlaceholder" xml:space="preserve">
@@ -958,17 +958,17 @@
       </trans-unit>
       <trans-unit id="ShowMeHowOnboarding.SubtitleStepOne.V2" xml:space="preserve">
         <source>Long press on the Home screen until the icons start to jiggle.</source>
-        <target>Басты экранда таңбашалар дірілдей бастағанша ұзақ басып тұрыңыз.</target>
+        <target>Негізгі экранды таңбашалар дірілдей бастағанша басып тұрыңыз.</target>
         <note>This is the subtitle text for step one that is displayed in the Show Me How Onboarding Screen</note>
       </trans-unit>
       <trans-unit id="ShowMeHowOnboarding.SubtitleStepThree.V2" xml:space="preserve">
         <source>Search for %@. Then choose a widget.</source>
-        <target>%@ іздеңіз. Содан кейін виджетті таңдаңыз.</target>
+        <target>%@ қолданбасын іздеп, виджетті таңдаңыз.</target>
         <note>This is the subtitle text for step three that is displayed in the Show Me How onboarding screen. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="ShowMeHowOnboarding.SubtitleStepTwo.V2" xml:space="preserve">
         <source>Tap on the plus icon.</source>
-        <target>Плюс таңбашасына шертіңіз.</target>
+        <target>Қосу таңбашасын түртіңіз.</target>
         <note>This is the subtitle text for step two that is displayed in the Show Me How Onboarding Screen</note>
       </trans-unit>
       <trans-unit id="ShowMeHowOnboarding.Title.V2" xml:space="preserve">
@@ -1003,62 +1003,62 @@
       </trans-unit>
       <trans-unit id="Siri.favoriteUrl" xml:space="preserve">
         <source>Open Favorite Site</source>
-        <target>Таңдамалы сайтты ашу</target>
+        <target>Таңдаулы сайтты ашу</target>
         <note>Title for screen to add a favorite URL to Siri.</note>
       </trans-unit>
       <trans-unit id="Siri.openURL" xml:space="preserve">
         <source>Open Favorite Site</source>
-        <target>Таңдамалы сайтты ашу</target>
+        <target>Таңдаулы сайтты ашу</target>
         <note>Title of option in settings to set up Siri to open a specified URL in Focus/Klar.</note>
       </trans-unit>
       <trans-unit id="Siri.urlToOpen" xml:space="preserve">
         <source>URL to open</source>
-        <target>Ашу үшін URL</target>
+        <target>Ашылатын URL адресі</target>
         <note>Label for input to set a favorite URL to be opened by Siri.</note>
       </trans-unit>
       <trans-unit id="Tip.Biometric.Title" xml:space="preserve">
         <source>Lock %@ when a site is open:</source>
-        <target>Сайт ашық кезде %@ бұғаттау:</target>
+        <target>Сайт ашық тұрғанда %@ қолданбасын құлыптау:</target>
         <note>Text for a label that indicates the title for biometric tip. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Tip.BiometricFaceId.Description" xml:space="preserve">
         <source>Turn on Face ID</source>
-        <target>Face ID іске қосу</target>
+        <target>Face ID мүмкіндігін іске қосу</target>
         <note>Text for a label that indicates the description for biometric Face ID tip.</note>
       </trans-unit>
       <trans-unit id="Tip.BiometricTouchId.Description" xml:space="preserve">
         <source>Turn on Touch ID</source>
-        <target>Touch ID іске қосу</target>
+        <target>Touch ID мүмкіндігін іске қосу</target>
         <note>Text for a label that indicates the description for biometric Touch ID tip.</note>
       </trans-unit>
       <trans-unit id="Tip.RequestDesktop.Description" xml:space="preserve">
         <source>Page Actions &gt; Request Desktop Site</source>
-        <target>Бет әрекеттері &gt; Сайттың толық нұсқасы</target>
+        <target>Бет әрекеттері &gt; Сайттың компьютерлік нұсқасын ашу</target>
         <note>Text for a label that indicates the description for request desktop tip.</note>
       </trans-unit>
       <trans-unit id="Tip.RequestDesktop.Title" xml:space="preserve">
         <source>Want to see the full desktop version of a site?</source>
-        <target>Сайттың жұмыс үстел нұсқасын көргіңіз келе ме?</target>
+        <target>Сайттың компьютерге арналған толық нұсқасын көргіңіз келе ме?</target>
         <note>Text for a label that indicates the title for request desktop tip.</note>
       </trans-unit>
       <trans-unit id="Tip.ShareTrackers.Description" xml:space="preserve">
         <source>%@ trackers blocked so far</source>
-        <target>Осы уақытқа %@ трекер бұғатталған</target>
+        <target>Осы уақытқа дейін %@ трекер бұғатталды</target>
         <note>Text for a label that indicates the description for share trackers tip. %@ is the number of trackers blocked. Only shown when there are more than 10 trackers blocked. For locales where we would need plural support, please feel free to translate this string as `Trackers blocked so far: %@` instead.</note>
       </trans-unit>
       <trans-unit id="Tip.ShareTrackers.Title" xml:space="preserve">
         <source>You browse. %@ blocks.</source>
-        <target>Сіз шоласыз. %@ бұғаттайды.</target>
+        <target>Сіз шоласыз. %@ трекерлерді бұғаттайды.</target>
         <note>Text for a label that indicates the title for share trackers tip. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Tip.Shortcuts.Description" xml:space="preserve">
         <source>Select Add to Shortcuts from the %@ menu</source>
-        <target>%@ мәзірінен Жарлықтарға қосу опциясын таңдаңыз</target>
+        <target>%@ қолданбасының мәзірінен «Жарлықтарға қосу» тармағын таңдаңыз</target>
         <note>Text for a label that indicates the description for shortcuts tip. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Tip.Shortcuts.Title" xml:space="preserve">
         <source>Create shortcuts to the sites you visit most:</source>
-        <target>Ең көп шолатын сайттарға жарлықтарды жасаңыз:</target>
+        <target>Ең жиі кіретін сайттарға жарлық жасаңыз:</target>
         <note>Text for a label that indicates the title for shortcuts tip.</note>
       </trans-unit>
       <trans-unit id="Tip.SiriErase.Description" xml:space="preserve">
@@ -1068,7 +1068,7 @@
       </trans-unit>
       <trans-unit id="Tip.SiriErase.Title" xml:space="preserve">
         <source>“Siri, erase my %@ session.”</source>
-        <target>"Siri, менің %@ сессиямды өшір."</target>
+        <target>«Siri, %@ қолданбасындағы шолу сеансын өшіріңіз.»</target>
         <note>Text for a label that indicates the title for siri erase tip. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="Tip.SiriFavorite.Description" xml:space="preserve">
@@ -1078,7 +1078,7 @@
       </trans-unit>
       <trans-unit id="Tip.SiriFavorite.Title" xml:space="preserve">
         <source>“Siri, open my favorite site.”</source>
-        <target>"Siri, менің сүйікті сайтымды аш."</target>
+        <target>«Siri, таңдаулы сайтымды ашыңыз.»</target>
         <note>Text for a label that indicates the title for siri favorite tip.</note>
       </trans-unit>
       <trans-unit id="Tip.SitesNotWorking.Description" xml:space="preserve">
@@ -1088,47 +1088,47 @@
       </trans-unit>
       <trans-unit id="Tip.SitesNotWorking.Title" xml:space="preserve">
         <source>Site missing content or acting strange?</source>
-        <target>Сайттың мазмұны жоқ, немесе мінез-құлығы біртүрлі ме?</target>
+        <target>Сайттың кейбір мазмұны көрінбей тұр ма немесе сайт дұрыс жұмыс істемей ме?</target>
         <note>Text for a label that indicates the title for sites not working tip.</note>
       </trans-unit>
       <trans-unit id="TodayWidget.SearchInApp.Instruction" xml:space="preserve">
         <source>Search in %@</source>
-        <target>%@ көмегімен іздеу</target>
+        <target>%@ қолданбасында іздеу</target>
         <note>Text shown on quick action widget inviting the user to browse in the app. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="TooltipBodyText.ContextMenu" xml:space="preserve">
         <source>Go to Settings to manage specific privacy &amp; security options.</source>
-        <target>Арнайы жекелік пен қауіпсіздік опцияларын басқару үшін "Баптаулар" бөліміне өтіңіз.</target>
+        <target>Жекелік пен қауіпсіздік параметрлерін реттеу үшін «Баптаулар» бөліміне өтіңіз.</target>
         <note>This is the body text that is displayed for the Context Menu icon tooltip</note>
       </trans-unit>
       <trans-unit id="TooltipBodyText.Privacy" xml:space="preserve">
         <source>These default settings offer strong protection. But it’s easy to tweak the settings to meet your specific needs.</source>
-        <target>Бұл бастапқы баптаулар қатаң қорғаныс ұсынады. Бірақ нақты қажеттіліктеріңізді қанағаттандыру үшін баптауларды өзгерту оңай.</target>
+        <target>Бастапқы баптаулар сенімді қорғаныс береді. Оларды өз қажетіңізге қарай оңай өзгерте аласыз.</target>
         <note>This is the body text that is displayed for the Privacy tooltip</note>
       </trans-unit>
       <trans-unit id="TooltipBodyText.SearchBar" xml:space="preserve">
         <source>Start your private browsing session, and we’ll block trackers and other bad stuff as you go.</source>
-        <target>Жекелік шолу сеансын бастаңыз, сонда біз трекерлерді және басқа да жаман нәрселерді бұғаттаймыз.</target>
+        <target>Жекелік шолуды бастаңыз. Шолу кезінде трекерлерді және басқа да зиянды элементтерді бұғаттаймыз.</target>
         <note>This is the body text that is displayed for the Search Bar tooltip</note>
       </trans-unit>
       <trans-unit id="TooltipBodyText.ShieldIcon" xml:space="preserve">
         <source>%@ stopped this site from spying on you. Tap the shield for info on what we blocked.</source>
-        <target>%@ бұл сайттың сізге тыңшылық жасауын тоқтатты. Біз блоктаған нәрселер туралы ақпарат алу үшін қалқанды шертіңіз.</target>
+        <target>%@ қолданбасы бұл сайттың сізді бақылауына жол бермеді. Не бұғатталғанын көру үшін қалқанды түртіңіз.</target>
         <note>This is the body text that is displayed for the Shield icon tooltip. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="TooltipBodyText.ShieldIconTrackerBlocked.V2" xml:space="preserve">
         <source>Got ‘em! We stopped this site from spying on you. Tap the shield any time to see what we’re blocking.</source>
-        <target>Ұстадық! Біз бұл сайттың сізге тыңшылық жасауын тоқтаттық. Біз блоктаған нәрселер туралы ақпарат алу үшін қалқанды шертіңіз.</target>
+        <target>Трекерлерді ұстадық! Бұл сайттың сізді бақылауына жол бермедік. Не бұғатталып жатқанын көру үшін қалқанды кез келген уақытта түртіңіз.</target>
         <note>This is the body text that is displayed for the Shield icon tooltip when we block trackers for the first time on a website</note>
       </trans-unit>
       <trans-unit id="TooltipBodyText.TrashIcon" xml:space="preserve">
         <source>Tap the trash anytime to remove all traces of your current session.</source>
-        <target>Ағымдағы сессияның барлық іздерін кетіру үшін кез келген уақытта себетті шертіңіз.</target>
+        <target>Ағымдағы сеанстың барлық ізін өшіру үшін себетті кез келген уақытта түртіңіз.</target>
         <note>This is the body text that is displayed for the Trash icon tooltip</note>
       </trans-unit>
       <trans-unit id="TooltipBodyText.TrashIcon.V2" xml:space="preserve">
         <source>Tap here to trash it all — history, cookies, everything — and start fresh on a new tab.</source>
-        <target>Барлығын қоқысқа тастау үшін осында шертіңіз — тарих, cookie файлдары, барлығы — және жаңа беттен жаңадан бастаңыз.</target>
+        <target>Шолу тарихын, cookie файлдарын және қалған деректерді өшіріп, жаңа беттен бастау үшін осы жерді түртіңіз.</target>
         <note>This is the body text that is displayed for the Trash icon tooltip</note>
       </trans-unit>
       <trans-unit id="TooltipTitleText.Privacy" xml:space="preserve">
@@ -1138,7 +1138,7 @@
       </trans-unit>
       <trans-unit id="URL.addToAutocompleteLabel" xml:space="preserve">
         <source>Add link to autocomplete</source>
-        <target>Автотолықтыру үшін сілтемені қосу</target>
+        <target>Сілтемені автотолтыру тізіміне қосу</target>
         <note>Label displayed for button used as a shortcut to add a link to the list of URLs to autocomplete.</note>
       </trans-unit>
       <trans-unit id="URL.contextMenu" xml:space="preserve">
@@ -1148,7 +1148,7 @@
       </trans-unit>
       <trans-unit id="URL.eraseButtonLabel" xml:space="preserve">
         <source>ERASE</source>
-        <target>ӨШІРУ</target>
+        <target>Өшіру</target>
         <note>Erase button in the URL bar</note>
       </trans-unit>
       <trans-unit id="URL.eraseMessageLabel2" xml:space="preserve">
@@ -1158,7 +1158,7 @@
       </trans-unit>
       <trans-unit id="URL.findOnPageLabel" xml:space="preserve">
         <source>Find in page: %@</source>
-        <target>Беттен табу: %@</target>
+        <target>Беттен іздеу: %@</target>
         <note>Label displayed for find in page button when typing in the URL Bar. %@ is any text the user has typed into the URL bar that they want to find on the current page.</note>
       </trans-unit>
       <trans-unit id="URL.paste" xml:space="preserve">
@@ -1168,27 +1168,27 @@
       </trans-unit>
       <trans-unit id="URL.placeholderText" xml:space="preserve">
         <source>Search or enter address</source>
-        <target>Іздеу немесе адрес</target>
+        <target>Іздеу немесе адрес енгізу</target>
         <note>Placeholder text shown in the URL bar before the user navigates to a page</note>
       </trans-unit>
       <trans-unit id="URL.searchLabel" xml:space="preserve">
         <source>Search for %@</source>
-        <target>%@ дегенді іздеу</target>
+        <target>«%@» деп іздеу</target>
         <note>Label displayed for search button when typing in the URL bar. %@ is the text type by the user.</note>
       </trans-unit>
       <trans-unit id="URL.trackersBlockedLabel" xml:space="preserve">
         <source>Trackers blocked</source>
-        <target>Блокталған трекерлер</target>
+        <target>Бұғатталған трекерлер</target>
         <note>Text for the URL bar showing the number of trackers blocked on a webpage.</note>
       </trans-unit>
       <trans-unit id="WidgetOnboardingCard.ActionButton" xml:space="preserve">
         <source>Show Me How</source>
-        <target>Қалай жасау керектігін көрсету</target>
+        <target>Қалай қосу керегін көрсету</target>
         <note>Title for the action button shown on card view that will take the user to a tutorial explaining the user how to add an widget</note>
       </trans-unit>
       <trans-unit id="WidgetOnboardingCard.Subtitle" xml:space="preserve">
         <source>We’ll leave you to your private browsing, but get a quicker start next time with the %@ widget on your Home screen.</source>
-        <target>Біз сізді жеке шолуға қалдырамыз, бірақ келесі жолы негізгі экрандағы %@ виджетімен жылдамырақ бастауға болады.</target>
+        <target>Жекелік шолуды жалғастырыңыз. Келесіде негізгі экрандағы %@ виджеті арқылы шолуды тезірек бастай аласыз.</target>
         <note>Subtitle shown on card view explaining the app has a widget option. %@ is the app name (for example “Firefox Focus” or ”Firefox Klar”).</note>
       </trans-unit>
       <trans-unit id="WidgetOnboardingCard.Title" xml:space="preserve">
@@ -1198,22 +1198,22 @@
       </trans-unit>
       <trans-unit id="actionSheet.openIn" xml:space="preserve">
         <source>Open in %@</source>
-        <target>%@ көмегімен ашу</target>
+        <target>%@ қолданбасында ашу</target>
         <note>Title for action sheet item to open the current page in another application. %@ is the name of the application to open the current page.</note>
       </trans-unit>
       <trans-unit id="browser.copyAddressToast" xml:space="preserve">
         <source>URL Copied To Clipboard</source>
-        <target>URL алмасу буферіне көшірілді</target>
+        <target>URL адресі алмасу буферіне көшірілді</target>
         <note>Toast displayed after a URL has been copied to the clipboard</note>
       </trans-unit>
       <trans-unit id="browserShortcutDescription.selectLocationBar" xml:space="preserve">
         <source>Select Location Bar</source>
-        <target>Орналасу жолағын таңдау</target>
+        <target>Адрес жолағын таңдау</target>
         <note>Label to display in the Discoverability overlay for keyboard shortcuts</note>
       </trans-unit>
       <trans-unit id="externalAppLinkWithAppName.messageTitle" xml:space="preserve">
         <source>%1$@ wants to open %2$@</source>
-        <target>%1$@ %2$@ ашқысы келеді</target>
+        <target>%1$@ қолданбасы %2$@ қолданбасын ашқысы келеді</target>
         <note>Dialog title used for opening an external app from Focus. %1$@ is the app name (for example “Firefox Focus” or ”Firefox Klar”), %2$@ is the app it wants to open.</note>
       </trans-unit>
       <trans-unit id="settings.Search.SearchTemplateExample" xml:space="preserve">
@@ -1228,7 +1228,7 @@
       </trans-unit>
       <trans-unit id="shareMenu.copyAddress" xml:space="preserve">
         <source>Copy Address</source>
-        <target>Адресін көшіріп алу</target>
+        <target>Адресті көшіру</target>
         <note>Text for the share menu when a user wants to copy a URL.</note>
       </trans-unit>
       <trans-unit id="trackingProtection.connectionNotSecureLabel" xml:space="preserve">
@@ -1248,12 +1248,12 @@
       </trans-unit>
       <trans-unit id="trackingProtection.statusOff" xml:space="preserve">
         <source>Protections are OFF for this session</source>
-        <target>Бұл сессия үшін қорғаныс СӨНДІРІЛГЕН</target>
+        <target>Бұл сеанста қорғаныс сөндірулі</target>
         <note>Text for the status off from Tracking Protection.</note>
       </trans-unit>
       <trans-unit id="trackingProtection.statusOn" xml:space="preserve">
         <source>Protections are ON for this session</source>
-        <target>Бұл сессия үшін қорғаныс ІСКЕ ҚОСЫЛҒАН</target>
+        <target>Бұл сеанста қорғаныс іске қосулы</target>
         <note>Text for the status on from Tracking Protection.</note>
       </trans-unit>
       <trans-unit id="trackingProtection.toggleLabel2" xml:space="preserve">
@@ -1263,12 +1263,12 @@
       </trans-unit>
       <trans-unit id="trackingProtection.trackersBlockedLabel" xml:space="preserve">
         <source>Trackers blocked since %@</source>
-        <target>%@ бастап, бұғатталған трекер саны</target>
+        <target>%@ күнінен бері бұғатталған трекерлер саны</target>
         <note>Text for tracking protection screen showing the number of trackers blocked since the app install. %@ is replaced with the install date of the application.</note>
       </trans-unit>
       <trans-unit id="trackingProtection.trackersHeader" xml:space="preserve">
         <source>Trackers and scripts to block</source>
-        <target>Бұғаттау үшін трекерлер және скрипттер</target>
+        <target>Бұғатталатын трекерлер мен скрипттер</target>
         <note>Text for the header of trackers section from Tracking Protection.</note>
       </trans-unit>
     </body>
@@ -1280,7 +1280,7 @@
     <body>
       <trans-unit id="NSHumanReadableDescription" xml:space="preserve">
         <source>Content blocking and tracking protection from Mozilla</source>
-        <target>Mozilla-дан мазмұнды блоктау және бақылаудан қорғаныс</target>
+        <target>Mozilla-ның мазмұнды бұғаттау және бақылаудан қорғау құралдары</target>
         <note>Human readable description</note>
       </trans-unit>
     </body>
@@ -1292,12 +1292,12 @@
     <body>
       <trans-unit id="TodayWidget.QuickActionGalleryDescription" xml:space="preserve">
         <source>Add a %@ shortcut to your Home screen. After adding the widget, touch and hold to edit it and select a different shortcut.</source>
-        <target>%@ жарлығын үй экранына қосыңыз. Виджетті қосқаннан кейін, оны түзету үшін тиіп, басулы ұстаңыз және басқа жарлықты таңдаңыз.</target>
+        <target>%@ қолданбасының жарлығын негізгі экранға қосыңыз. Виджетті қосқан соң, оны басып тұрып түзетіңіз де, басқа жарлықты таңдаңыз.</target>
         <note>Description for small size widget to add it to home screen. %@ is the name of the app(Focus/Klar).</note>
       </trans-unit>
       <trans-unit id="TodayWidget.QuickActionGalleryDescriptionV2" xml:space="preserve">
         <source>Start a private search in %@ with your default search engine.</source>
-        <target>Негізгі іздеу жүйесімен %@ арқылы жекелік іздеуді бастаңыз.</target>
+        <target>%@ қолданбасында негізгі іздеу жүйеңізбен жекелік режимде іздеуді бастаңыз.</target>
         <note>Description for small size widget to add it to home screen. %@ is the name of the app(Focus/Klar).</note>
       </trans-unit>
       <trans-unit id="TodayWidget.QuickActionsGalleryTitle" xml:space="preserve">
@@ -1307,7 +1307,7 @@
       </trans-unit>
       <trans-unit id="TodayWidget.SearchInApp" xml:space="preserve">
         <source>Search in %@</source>
-        <target>%@ көмегімен іздеу</target>
+        <target>%@ қолданбасында іздеу</target>
         <note>Text shown on quick action widget inviting the user to browse in the app. %@ is the name of the app (Focus/Klar).</note>
       </trans-unit>
     </body>
